@@ -7,10 +7,17 @@
   "websiteUrl": "https://mcp.proteusmatrix.com",
   "repository": {
     "url": "https://github.com/PayMeImPal/proteus-mcp",
-    "source": "github"
+    "source": "github",
+    "id": "1490668236"
   },
   "remotes": [
-    { "type": "streamable-http", "url": "https://mcp.proteusmatrix.com/mcp" },
-    { "type": "sse", "url": "https://mcp.proteusmatrix.com/sse" }
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.proteusmatrix.com/mcp"
+    },
+    {
+      "type": "sse",
+      "url": "https://mcp.proteusmatrix.com/sse"
+    }
   ]
 }
