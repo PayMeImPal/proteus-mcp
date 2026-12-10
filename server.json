@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.PayMeImPal/proteus-mcp",
+  "title": "Proteus B2A Deterministic Compute & Data MCP",
+  "description": "106 deterministic B2A tools: US county tax/FEMA risk, SEC EDGAR, macro finance, security & ETL.",
+  "version": "2.0.0",
+  "websiteUrl": "https://mcp.proteusmatrix.com",
+  "repository": {
+    "url": "https://github.com/PayMeImPal/proteus-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    { "type": "streamable-http", "url": "https://mcp.proteusmatrix.com/mcp" },
+    { "type": "sse", "url": "https://mcp.proteusmatrix.com/sse" }
+  ]
+}

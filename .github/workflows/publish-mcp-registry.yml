@@ -1,0 +1,38 @@
+name: Publish to Official MCP Registry
+
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ['server.json']
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Validate server.json metadata constraints
+        run: |
+          node -e '
+            const fs = require("fs");
+            const s = JSON.parse(fs.readFileSync("server.json", "utf8"));
+            if (!s.title || s.title.length > 100) throw new Error("title length must be <= 100");
+            if (!s.description || s.description.length > 100) throw new Error("description length must be <= 100");
+            console.log("server.json valid:", s.name, "title_len=" + s.title.length, "desc_len=" + s.description.length);
+          '
+
+      - name: Download mcp-publisher
+        run: |
+          curl -fsSL https://github.com/modelcontextprotocol/registry/releases/download/v1.8.23/mcp-publisher_linux_amd64.tar.gz | tar -xz mcp-publisher
+          chmod +x ./mcp-publisher
+
+      - name: Login via GitHub OIDC and publish
+        run: |
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish

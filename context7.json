@@ -1,0 +1,6 @@
+{
+  "projectTitle": "Proteus B2A MCP Gateway (106 Deterministic Agent Tools)",
+  "description": "Deterministic MCP tools replacing brittle web scraping and ungrounded LLM math across US property tax/FEMA risk (3,144 counties), macro finance, SEC EDGAR, geospatial surveying, AI FinOps, cybersecurity, DevOps, and clinical/tabular ETL.",
+  "folders": ["docs"],
+  "excludeFolders": ["node_modules", ".git", ".github"]
+}
