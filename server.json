@@ -3,7 +3,7 @@
   "name": "io.github.PayMeImPal/proteus-mcp",
   "title": "Proteus B2A Deterministic Compute & Data MCP",
   "description": "106 deterministic B2A tools: US county tax/FEMA risk, SEC EDGAR, macro finance, security & ETL.",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "websiteUrl": "https://mcp.proteusmatrix.com",
   "repository": {
     "url": "https://github.com/PayMeImPal/proteus-mcp",
