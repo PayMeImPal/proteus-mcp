@@ -4,7 +4,7 @@ import os from 'node:os';
 import path from 'node:path';
 import readline from 'node:readline';
 
-const VERSION = '2.0.1';
+const VERSION = '2.0.2';
 const DEFAULT_MCP_URL = 'https://mcp.proteusmatrix.com/mcp';
 const USER_AGENT = `proteus-mcp/${VERSION}`;
 const CRED_DIR = path.join(os.homedir(), '.config', 'proteus-mcp');

@@ -1,12 +1,13 @@
 {
-  "name": "proteus-mcp",
-  "version": "2.0.1",
+  "name": "proteusmatrix-mcp",
+  "version": "2.0.2",
   "description": "Zero-dependency MCP stdio-to-HTTP bridge and 106-tool deterministic compute docs for https://mcp.proteusmatrix.com",
   "type": "module",
   "bin": {
+    "proteusmatrix-mcp": "./bin/proteus-mcp.mjs",
     "proteus-mcp": "./bin/proteus-mcp.mjs"
   },
-  "files": ["bin/", "docs/", "server.json", "context7.json", "README.md", "LICENSE"],
+  "files": ["bin/", "docs/", "assets/", "glama.json", "server.json", "context7.json", "README.md", "LICENSE"],
   "engines": { "node": ">=18.0.0" },
   "keywords": ["mcp", "model-context-protocol", "b2a", "x402", "property-tax", "fema", "sec-edgar", "finops", "cloudflare-workers"],
   "license": "MIT",

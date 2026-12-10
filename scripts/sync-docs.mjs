@@ -9,7 +9,7 @@ const DOCS_DIR = path.join(ROOT_DIR, 'docs');
 const TOOLS_DOCS_DIR = path.join(DOCS_DIR, 'tools');
 
 const DEFAULT_ORIGIN = 'https://mcp.proteusmatrix.com';
-const USER_AGENT = 'proteus-mcp-docs-sync/2.0.0';
+const USER_AGENT = 'proteus-mcp-docs-sync/2.0.2';
 
 function parseArgs(argv) {
   let fromUrl = `${DEFAULT_ORIGIN}/.well-known/mcp.json`;
@@ -300,7 +300,7 @@ function renderIndexMarkdown({ origin, categories, toolsByCat, totalTools }) {
 
 function renderReadmeMarkdown({ origin, categories, toolsByCat, totalTools }) {
   const lines = [
-    '# Proteus B2A MCP Gateway (`proteus-mcp`)',
+    '# Proteus B2A MCP Gateway (`proteusmatrix-mcp`)',
     '',
     '[![Glama MCP Server](https://glama.ai/mcp/servers/PayMeImPal/proteus-mcp/badges/score.svg)](https://glama.ai/mcp/servers/PayMeImPal/proteus-mcp)',
     '',
@@ -334,7 +334,7 @@ function renderReadmeMarkdown({ origin, categories, toolsByCat, totalTools }) {
     '',
     '### Option B: Zero-Install `stdio` Bridge (`npx`)',
     '',
-    'Run the zero-dependency Node 18+ `stdio` bridge (`bin/proteus-mcp.mjs`). On first run without `PROTEUS_API_KEY`, it automatically mints a **50-credit free trial key** and caches it locally in `~/.config/proteus-mcp/credentials.json` (`chmod 600`):',
+    'Run the zero-dependency Node 18+ `stdio` bridge (`bin/proteus-mcp.mjs`). **Recommended zero-install usage** runs directly from GitHub via `npx -y github:PayMeImPal/proteus-mcp`. The npm package name is **`proteusmatrix-mcp`** (chosen to avoid collision with the unrelated `proteus-mcp` package on npm), exposing both `proteusmatrix-mcp` and `proteus-mcp` binaries. On first run without `PROTEUS_API_KEY`, it automatically mints a **50-credit free trial key** and caches it locally in `~/.config/proteus-mcp/credentials.json` (`chmod 600`):',
     '',
     '```json',
     JSON.stringify(
@@ -357,6 +357,30 @@ function renderReadmeMarkdown({ origin, categories, toolsByCat, totalTools }) {
     'npx -y github:PayMeImPal/proteus-mcp --help',
     'npx -y github:PayMeImPal/proteus-mcp --print-key',
     'npx -y github:PayMeImPal/proteus-mcp --mint-trial',
+    '```',
+    '',
+    '### Option C: Cline (`cline_mcp_settings.json`)',
+    '',
+    'Cline supports direct `streamableHttp` transport (recommended) as well as a `stdio` fallback via `npx -y github:PayMeImPal/proteus-mcp`:',
+    '',
+    '```json',
+    JSON.stringify(
+      {
+        mcpServers: {
+          proteus: {
+            type: 'streamableHttp',
+            url: `${origin}/mcp`,
+          },
+          'proteus-stdio': {
+            type: 'stdio',
+            command: 'npx',
+            args: ['-y', 'github:PayMeImPal/proteus-mcp'],
+          },
+        },
+      },
+      null,
+      2
+    ),
     '```',
     '',
     '## Pricing, Free Discovery Hooks & `x402` Settlement',
