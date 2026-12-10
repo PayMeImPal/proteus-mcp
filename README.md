@@ -1,5 +1,7 @@
 # Proteus B2A MCP Gateway (`proteusmatrix-mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-paymeimpal-proteus-mcp-36e71813/badge.svg)](https://www.tensorblock.co/mcp/servers/github-paymeimpal-proteus-mcp-36e71813)
+
 [![Glama MCP Server](https://glama.ai/mcp/servers/PayMeImPal/proteus-mcp/badges/score.svg)](https://glama.ai/mcp/servers/PayMeImPal/proteus-mcp)
 
 Deterministic Business-to-Agent (B2A) Model Context Protocol server and zero-dependency stdio bridge exposing **106 deterministic tools across 9 domains** backed by Cloudflare Workers + D1 SQLite.
