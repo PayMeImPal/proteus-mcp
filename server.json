@@ -3,13 +3,33 @@
   "name": "io.github.PayMeImPal/proteus-mcp",
   "title": "Proteus B2A Deterministic Compute & Data MCP",
   "description": "106 deterministic B2A tools: US county tax/FEMA risk, SEC EDGAR, macro finance, security & ETL.",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "websiteUrl": "https://mcp.proteusmatrix.com",
   "repository": {
     "url": "https://github.com/PayMeImPal/proteus-mcp",
     "source": "github",
     "id": "1490668236"
   },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "proteusmatrix-mcp",
+      "version": "2.0.3",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "PROTEUS_API_KEY",
+          "description": "Optional Proteus API key; auto-mints a 50-credit free trial key on first run if omitted.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
