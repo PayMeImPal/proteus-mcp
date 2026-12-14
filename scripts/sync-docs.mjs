@@ -256,7 +256,7 @@ function renderToolMarkdown({ tool, mcpTool, categoryLabel, origin, efficiencyNo
           },
           'proteus-stdio': {
             command: 'npx',
-            args: ['-y', 'github:PayMeImPal/proteus-mcp'],
+            args: ['-y', 'proteusmatrix-mcp'],
           },
         },
       },
@@ -277,7 +277,7 @@ function renderIndexMarkdown({ origin, categories, toolsByCat, totalTools }) {
     `- **MCP Streamable HTTP**: \`${origin}/mcp\``,
     `- **Legacy SSE**: \`${origin}/sse\``,
     `- **Discovery Manifest**: \`${origin}/.well-known/mcp.json\``,
-    `- **Zero-Install Stdio Bridge**: \`npx -y github:PayMeImPal/proteus-mcp\``,
+    `- **Zero-Install Stdio Bridge**: \`npx -y proteusmatrix-mcp\` (GitHub fallback: \`npx -y github:PayMeImPal/proteus-mcp\`)`,
     `- **Unit Economics**: \`1 credit = $0.002 USD\` | Base Mainnet \`x402\` USDC (\`eip155:8453\`) | Free hooks: \`resolve_us_county_fips\`, \`ref_catalog_search_proteus_tools\``,
     '',
   ];
@@ -309,7 +309,7 @@ function renderReadmeMarkdown({ origin, categories, toolsByCat, totalTools }) {
     '- **Live Streamable HTTP Endpoint**: `' + `${origin}/mcp` + '`',
     '- **Legacy SSE Endpoint**: `' + `${origin}/sse` + '`',
     '- **Machine Manifest**: `' + `${origin}/.well-known/mcp.json` + '` | `' + `${origin}/llms.txt` + '` | `' + `${origin}/llms-full.txt` + '`',
-    '- **Glama Directory**: [Glama MCP Server](https://glama.ai/mcp/servers/PayMeImPal/proteus-mcp) | [Glama MCP Inspector](https://glama.ai/mcp/inspector)',
+    '- **Packages & Directories**: [npm `proteusmatrix-mcp`](https://www.npmjs.com/package/proteusmatrix-mcp) | [Glama MCP Server](https://glama.ai/mcp/servers/PayMeImPal/proteus-mcp) | [Glama MCP Inspector](https://glama.ai/mcp/inspector) | [Context7 Docs](https://context7.com/paymeimpal/proteus-mcp)',
     '- **Full Documentation Index**: [docs/INDEX.md](./docs/INDEX.md)',
     '',
     '## Quickstart',
@@ -334,7 +334,8 @@ function renderReadmeMarkdown({ origin, categories, toolsByCat, totalTools }) {
     '',
     '### Option B: Zero-Install `stdio` Bridge (`npx`)',
     '',
-    'Run the zero-dependency Node 18+ `stdio` bridge (`bin/proteus-mcp.mjs`). **Recommended zero-install usage** runs directly from GitHub via `npx -y github:PayMeImPal/proteus-mcp`. The npm package name is **`proteusmatrix-mcp`** (chosen to avoid collision with the unrelated `proteus-mcp` package on npm), exposing both `proteusmatrix-mcp` and `proteus-mcp` binaries. On first run without `PROTEUS_API_KEY`, it automatically mints a **50-credit free trial key** and caches it locally in `~/.config/proteus-mcp/credentials.json` (`chmod 600`):',
+    'Run the zero-dependency Node 18+ `stdio` bridge (`bin/proteus-mcp.mjs`) via npm (`npx -y proteusmatrix-mcp`) or directly from GitHub (`npx -y github:PayMeImPal/proteus-mcp`). The package exposes both `proteusmatrix-mcp` and `proteus-mcp` binaries. On first run without `PROTEUS_API_KEY`, it automatically mints a **50-credit free trial key** and caches it locally in `~/.config/proteus-mcp/credentials.json` (`chmod 600`):',
+
     '',
     '```json',
     JSON.stringify(
@@ -342,7 +343,7 @@ function renderReadmeMarkdown({ origin, categories, toolsByCat, totalTools }) {
         mcpServers: {
           proteus: {
             command: 'npx',
-            args: ['-y', 'github:PayMeImPal/proteus-mcp'],
+            args: ['-y', 'proteusmatrix-mcp'],
           },
         },
       },
@@ -354,14 +355,14 @@ function renderReadmeMarkdown({ origin, categories, toolsByCat, totalTools }) {
     'CLI helpers:',
     '',
     '```bash',
-    'npx -y github:PayMeImPal/proteus-mcp --help',
-    'npx -y github:PayMeImPal/proteus-mcp --print-key',
-    'npx -y github:PayMeImPal/proteus-mcp --mint-trial',
+    'npx -y proteusmatrix-mcp --help',
+    'npx -y proteusmatrix-mcp --print-key',
+    'npx -y proteusmatrix-mcp --mint-trial',
     '```',
     '',
     '### Option C: Cline (`cline_mcp_settings.json`)',
     '',
-    'Cline supports direct `streamableHttp` transport (recommended) as well as a `stdio` fallback via `npx -y github:PayMeImPal/proteus-mcp`:',
+    'Cline supports direct `streamableHttp` transport (recommended) as well as a `stdio` fallback via `npx -y proteusmatrix-mcp`:',
     '',
     '```json',
     JSON.stringify(
@@ -374,7 +375,7 @@ function renderReadmeMarkdown({ origin, categories, toolsByCat, totalTools }) {
           'proteus-stdio': {
             type: 'stdio',
             command: 'npx',
-            args: ['-y', 'github:PayMeImPal/proteus-mcp'],
+            args: ['-y', 'proteusmatrix-mcp'],
           },
         },
       },

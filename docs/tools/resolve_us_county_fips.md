@@ -58,7 +58,7 @@ This discovery hook is permanently free (`0` credits, no API key or `x402` signa
       "command": "npx",
       "args": [
         "-y",
-        "github:PayMeImPal/proteus-mcp"
+        "proteusmatrix-mcp"
       ]
     }
   }

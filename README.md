@@ -7,7 +7,7 @@ Deterministic Business-to-Agent (B2A) Model Context Protocol server and zero-dep
 - **Live Streamable HTTP Endpoint**: `https://mcp.proteusmatrix.com/mcp`
 - **Legacy SSE Endpoint**: `https://mcp.proteusmatrix.com/sse`
 - **Machine Manifest**: `https://mcp.proteusmatrix.com/.well-known/mcp.json` | `https://mcp.proteusmatrix.com/llms.txt` | `https://mcp.proteusmatrix.com/llms-full.txt`
-- **Glama Directory**: [Glama MCP Server](https://glama.ai/mcp/servers/PayMeImPal/proteus-mcp) | [Glama MCP Inspector](https://glama.ai/mcp/inspector)
+- **Packages & Directories**: [npm `proteusmatrix-mcp`](https://www.npmjs.com/package/proteusmatrix-mcp) | [Glama MCP Server](https://glama.ai/mcp/servers/PayMeImPal/proteus-mcp) | [Glama MCP Inspector](https://glama.ai/mcp/inspector) | [Context7 Docs](https://context7.com/paymeimpal/proteus-mcp)
 - **Full Documentation Index**: [docs/INDEX.md](./docs/INDEX.md)
 
 ## Quickstart
@@ -28,7 +28,7 @@ Add directly to Claude Desktop, Cursor, Windsurf, VS Code, or Antigravity:
 
 ### Option B: Zero-Install `stdio` Bridge (`npx`)
 
-Run the zero-dependency Node 18+ `stdio` bridge (`bin/proteus-mcp.mjs`). **Recommended zero-install usage** runs directly from GitHub via `npx -y github:PayMeImPal/proteus-mcp`. The npm package name is **`proteusmatrix-mcp`** (chosen to avoid collision with the unrelated `proteus-mcp` package on npm), exposing both `proteusmatrix-mcp` and `proteus-mcp` binaries. On first run without `PROTEUS_API_KEY`, it automatically mints a **50-credit free trial key** and caches it locally in `~/.config/proteus-mcp/credentials.json` (`chmod 600`):
+Run the zero-dependency Node 18+ `stdio` bridge (`bin/proteus-mcp.mjs`) via npm (`npx -y proteusmatrix-mcp`) or directly from GitHub (`npx -y github:PayMeImPal/proteus-mcp`). The package exposes both `proteusmatrix-mcp` and `proteus-mcp` binaries. On first run without `PROTEUS_API_KEY`, it automatically mints a **50-credit free trial key** and caches it locally in `~/.config/proteus-mcp/credentials.json` (`chmod 600`):
 
 ```json
 {
@@ -37,7 +37,7 @@ Run the zero-dependency Node 18+ `stdio` bridge (`bin/proteus-mcp.mjs`). **Recom
       "command": "npx",
       "args": [
         "-y",
-        "github:PayMeImPal/proteus-mcp"
+        "proteusmatrix-mcp"
       ]
     }
   }
@@ -47,14 +47,14 @@ Run the zero-dependency Node 18+ `stdio` bridge (`bin/proteus-mcp.mjs`). **Recom
 CLI helpers:
 
 ```bash
-npx -y github:PayMeImPal/proteus-mcp --help
-npx -y github:PayMeImPal/proteus-mcp --print-key
-npx -y github:PayMeImPal/proteus-mcp --mint-trial
+npx -y proteusmatrix-mcp --help
+npx -y proteusmatrix-mcp --print-key
+npx -y proteusmatrix-mcp --mint-trial
 ```
 
 ### Option C: Cline (`cline_mcp_settings.json`)
 
-Cline supports direct `streamableHttp` transport (recommended) as well as a `stdio` fallback via `npx -y github:PayMeImPal/proteus-mcp`:
+Cline supports direct `streamableHttp` transport (recommended) as well as a `stdio` fallback via `npx -y proteusmatrix-mcp`:
 
 ```json
 {
@@ -68,7 +68,7 @@ Cline supports direct `streamableHttp` transport (recommended) as well as a `std
       "command": "npx",
       "args": [
         "-y",
-        "github:PayMeImPal/proteus-mcp"
+        "proteusmatrix-mcp"
       ]
     }
   }

@@ -3,7 +3,7 @@
 - **MCP Streamable HTTP**: `https://mcp.proteusmatrix.com/mcp`
 - **Legacy SSE**: `https://mcp.proteusmatrix.com/sse`
 - **Discovery Manifest**: `https://mcp.proteusmatrix.com/.well-known/mcp.json`
-- **Zero-Install Stdio Bridge**: `npx -y github:PayMeImPal/proteus-mcp`
+- **Zero-Install Stdio Bridge**: `npx -y proteusmatrix-mcp` (GitHub fallback: `npx -y github:PayMeImPal/proteus-mcp`)
 - **Unit Economics**: `1 credit = $0.002 USD` | Base Mainnet `x402` USDC (`eip155:8453`) | Free hooks: `resolve_us_county_fips`, `ref_catalog_search_proteus_tools`
 
 ## Core U.S. Property, FEMA Hazard & Surveying (`core-property-geo` — 6 tools)

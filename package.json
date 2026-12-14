@@ -11,6 +11,7 @@
   "engines": { "node": ">=18.0.0" },
   "keywords": ["mcp", "model-context-protocol", "b2a", "x402", "property-tax", "fema", "sec-edgar", "finops", "cloudflare-workers"],
   "license": "MIT",
+  "mcpName": "io.github.PayMeImPal/proteus-mcp",
   "homepage": "https://mcp.proteusmatrix.com",
   "repository": {
     "type": "git",

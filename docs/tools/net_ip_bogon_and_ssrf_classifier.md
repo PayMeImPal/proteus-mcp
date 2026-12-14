@@ -73,7 +73,7 @@ Send an unauthenticated `POST https://mcp.proteusmatrix.com/api/v1/tools/net_ip_
       "command": "npx",
       "args": [
         "-y",
-        "github:PayMeImPal/proteus-mcp"
+        "proteusmatrix-mcp"
       ]
     }
   }
